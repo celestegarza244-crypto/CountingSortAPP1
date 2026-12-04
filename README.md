@@ -194,8 +194,3 @@ namespace CountingSortAPP1.Benchmarking
 
 La lógica (`CountingSortEngine`, `BenchmarkRunner`) **no depende de ningún control**, así que se puede probar o reutilizar por separado. Las ventanas usan `TableLayoutPanel`, `FlowLayoutPanel`, `SplitContainer` y `Dock`, sin tamaños fijos en píxeles.
 
----
-
-## 👩‍💻 Autora
-
-**Celeste Anyelique Garza Mauricio**
